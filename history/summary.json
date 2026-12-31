@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 760,
-    "timeDay": 838,
-    "timeWeek": 718,
-    "timeMonth": 720,
+    "timeDay": 822,
+    "timeWeek": 730,
+    "timeMonth": 723,
     "timeYear": 744,
     "dailyMinutesDown": {
       "2026-06-24": 96
@@ -31,10 +31,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 718,
-    "timeDay": 588,
-    "timeWeek": 590,
-    "timeMonth": 635,
-    "timeYear": 687,
+    "timeDay": 670,
+    "timeWeek": 592,
+    "timeMonth": 636,
+    "timeYear": 688,
     "dailyMinutesDown": {
       "2026-06-18": 190
     }
@@ -45,16 +45,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/img.rennen.dev.ico",
     "slug": "image-hosting",
     "status": "up",
-    "uptime": "99.93%",
+    "uptime": "99.94%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 600,
-    "timeDay": 570,
-    "timeWeek": 562,
-    "timeMonth": 589,
-    "timeYear": 597,
+    "timeDay": 532,
+    "timeWeek": 548,
+    "timeMonth": 587,
+    "timeYear": 596,
     "dailyMinutesDown": {}
   }
 ]
